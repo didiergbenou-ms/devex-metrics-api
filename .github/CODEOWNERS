@@ -1,0 +1,9 @@
+# Code owners are automatically requested for review on matching paths.
+# This guarantees a human reviews every change — including PRs opened by
+# autonomous coding agents.
+
+*       @didiergbenou-ms
+
+# Security-sensitive areas warrant explicit ownership.
+/src/schemas/   @didiergbenou-ms
+/.github/       @didiergbenou-ms

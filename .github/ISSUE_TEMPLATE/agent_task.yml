@@ -1,0 +1,49 @@
+name: Agent-ready task
+description: A well-scoped task suitable for assigning to a Copilot coding agent.
+title: '[Agent] <concise task title>'
+labels: ['agent-ready']
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this template for small, well-scoped changes that an autonomous
+        coding agent can implement and open a PR for. Clear scope and acceptance
+        criteria are what make agent delegation reliable.
+  - type: textarea
+    id: goal
+    attributes:
+      label: Goal
+      description: One or two sentences describing the desired outcome.
+      placeholder: Add a `medianLeadTime` breakdown per deployment to the API response.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Relevant files / context
+      description: Point the agent at the files and conventions involved.
+      placeholder: |
+        - src/domain/dora.ts
+        - src/routes/metrics.ts
+        - Follow conventions in .github/copilot-instructions.md
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: Checklist the agent (and reviewer) must satisfy.
+      value: |
+        - [ ] Behavior implemented as described
+        - [ ] Unit/integration tests added or updated
+        - [ ] `npm run lint`, `npm run build`, and `npm test` pass
+        - [ ] No new runtime dependencies without justification
+    validations:
+      required: true
+  - type: textarea
+    id: out-of-scope
+    attributes:
+      label: Out of scope
+      description: Explicitly list what the agent should NOT change.
+    validations:
+      required: false

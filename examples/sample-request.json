@@ -1,0 +1,36 @@
+{
+  "periodDays": 14,
+  "deployments": [
+    {
+      "id": "dep-1001",
+      "firstCommitAt": "2026-06-01T09:00:00.000Z",
+      "deployedAt": "2026-06-01T11:30:00.000Z",
+      "success": true
+    },
+    {
+      "id": "dep-1002",
+      "firstCommitAt": "2026-06-02T08:15:00.000Z",
+      "deployedAt": "2026-06-02T10:00:00.000Z",
+      "success": true
+    },
+    {
+      "id": "dep-1003",
+      "firstCommitAt": "2026-06-03T13:00:00.000Z",
+      "deployedAt": "2026-06-03T18:45:00.000Z",
+      "success": false,
+      "restoredAt": "2026-06-03T19:30:00.000Z"
+    },
+    {
+      "id": "dep-1004",
+      "firstCommitAt": "2026-06-05T07:00:00.000Z",
+      "deployedAt": "2026-06-05T08:20:00.000Z",
+      "success": true
+    },
+    {
+      "id": "dep-1005",
+      "firstCommitAt": "2026-06-08T10:00:00.000Z",
+      "deployedAt": "2026-06-08T12:10:00.000Z",
+      "success": true
+    }
+  ]
+}
